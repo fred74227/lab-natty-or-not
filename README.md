@@ -1,4 +1,5 @@
 # Análise Preditiva de Custos de Mobilidade com IA Generativa
+![Dashboard de Análise Preditiva de Custos de Mobilidade](dashboard-mobilidade.png)
 
 ## 📒 Descrição
 Este projeto explora o uso de IAs Generativas para criar um cenário realista de análise de dados aplicados à gestão de mobilidade e contratos de frota. O objetivo é demonstrar como ferramentas de IA podem acelerar a produção de relatórios, visualizações e insights estratégicos no setor de saneamento e mobilidade corporativa, mantendo padrões técnicos e profissionais.
