@@ -1,51 +1,31 @@
-# Natural ou Fake Natty? Como Vencer na Era das IAs Generativas
-
-## 🚀 Introdução
-
-> Woooow! Look at this 👀
-
-Olá pessoal, Venilton da DIO aqui! Inspirado na hype _"Natty or Not"_ do fisiculturismo, este Lab da DIO te convida a conhecer o mundo das IAs Generativas, explorando o potencial dessas tendências tecnológicas incríveis!
-
-## 🎯 Bora Pro Desafio!? Você Já Venceu 💪🤓
-
-### Objetivos
-
-1. **Explorar IAs Generativas**: Utilize essas tecnologias para criar conteúdos que sejam o mais realista possível. Seja criativo! Você pode produzir imagens, textos, áudios, vídeos ou combinações de tudo isso!
-1. **Potfólio de Projetos**:
-    1. Faça o "fork" deste repositório, criando uma cópia em seu GitHub pessoal;
-    2. Edite seu README com os detalhes do seu projeto, siga nosso [Template](#template) (é só copiar, colar e preencher);
-    3. Submeta o link do seu repositório na plataforma da DIO. Pronto, você acabou de fortalecer seu portfólio de projetos nos perfis do GitHub e DIO 🚀
-1. **Efeito de Rede**: Compartilhe seus resultados nas redes sociais com a hashtag **#LabDIONattyOrNot**. Não esqueça de nos marcar: [DIO](https://www.linkedin.com/school/dio-makethechange) e [falvojr](https://www.linkedin.com/in/falvojr).
-
-### Template
-
-```markdown
-# Título do Projeto Extremamente Aesthetic ;)
+# Análise Preditiva de Custos de Mobilidade com IA Generativa
 
 ## 📒 Descrição
-Breve descrição do seu projeto
+Este projeto explora o uso de IAs Generativas para criar um cenário realista de análise de dados aplicados à gestão de mobilidade e contratos de frota. O objetivo é demonstrar como ferramentas de IA podem acelerar a produção de relatórios, visualizações e insights estratégicos no setor de saneamento e mobilidade corporativa, mantendo padrões técnicos e profissionais.
 
 ## 🤖 Tecnologias Utilizadas
-Liste as IAs Generativas e outras ferramentas usadas
+- **ChatGPT / Kimi** (OpenAI/Moonshot AI): Geração de texto técnico, descrição de metodologia e narrativa do projeto
+- **DALL-E 3 / Midjourney**: Criação de dashboards e infográficos visuais realistas
+- **Python (Pandas, Matplotlib, Seaborn)**: Análise de dados e geração de gráficos reais para comparação
+- **Power BI**: Referência visual para os dashboards gerados por IA
+- **Git/GitHub**: Versionamento e documentação do projeto
 
 ## 🧐 Processo de Criação
-Descreva como você criou o conteúdo
+1. **Definição do escopo:** Mapeei os principais KPIs de gestão de frota (custos por km, manutenção preventiva, consumo de combustível, tempo de inatividade)
+2. **Geração de texto com IA:** Utilizei o Kimi para estruturar uma metodologia de análise preditiva, incluindo descrição de dataset, técnicas de ML e interpretação de resultados
+3. **Geração de imagens com IA:** Criei prompts detalhados para produzir dashboards corporativos realistas, simulando interface do Power BI com métricas de mobilidade
+4. **Validação técnica:** Comparei as saídas da IA com dados reais de planilhas de contratos ativos, ajustando parâmetros para maior fidelidade
+5. **Documentação:** Estruturei o README seguindo padrões corporativos de documentação técnica
 
 ## 🚀 Resultados
-Apresente os resultados do seu projeto
+- Dashboard simulado com métricas de frota: custo médio por veículo, MTBF (Mean Time Between Failures), índice de disponibilidade
+- Relatório técnico gerado por IA com linguagem adequada a audiências executivas e técnicas
+- Comparação entre visualizações geradas por IA e gráficos reais produzidos em Python
+- Repositório documentado e versionado, pronto para integração ao portfólio profissional
 
-## 💭 Reflexão (Opcional)
-Comente sobre o desafio de criar algo 'natty' com IA.
-```
+## 💭 Reflexão
+O desafio de criar algo "natty" com IA reside no equilíbrio entre automação e rigor técnico. Ferramentas generativas aceleram drasticamente a produção de conteúdo, mas a validação humana permanece indispensável, especialmente em contextos corporativos onde a precisão dos dados impacta decisões estratégicas. A experiência reforçou a importância de manter o controle analítico sobre as saídas da IA, utilizando-a como acelerador, nunca como substituto do julgamento técnico.
 
-### Exemplos e Insigths
-
-- [E-BOOK](/exemplos/E-BOOK.md)
-- [Podcast](/exemplos/PODCAST.md)
-- [Vídeo (Avatar Virtual)](/exemplos/VIDEO.md)
-
-## Links Interessantes
-
-[Base10: If You’re Not First, You’re Last: How AI Becomes Mission Critical](https://base10.vc/post/generative-ai-mission-critical/)
-
-![Base10's Trend Map Generative AI](https://github.com/digitalinnovationone/lab-natty-or-not/assets/730492/f4df26e8-f8f7-4419-8252-c69d73ea930c)
+---
+Desenvolvido por Frederico Silvestre Leôncio como parte do Lab DIO Natty Or Not
+#LabDIONattyOrNot
